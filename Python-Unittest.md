@@ -41,5 +41,4 @@ class mainTest(unittest.TestCase):
 def setUp(self):
     self.chromeDriver = PATH('../drivers/mac/chromedriver') # chromedriver 위치 경로
     self.driver = webdriver.Chrome(executable_path=self.chromeDriver)
-    self.wait = WebDriverWait(self.driver, 5)
 ```
