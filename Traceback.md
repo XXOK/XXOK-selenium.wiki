@@ -15,7 +15,7 @@ except Exception:
     print("에러 발생 페이지 URL : ", self.driver.current_url) # 최종 page url 적어주기
 ```
 
-Example
+#### result
 
 ```python
 wwwauto/test_suite.py::detail_oneroomTest::runTest <- wwwauto/www_03_detail_oneroom.py Traceback (most recent call last):
