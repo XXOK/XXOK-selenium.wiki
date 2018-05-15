@@ -1,12 +1,12 @@
 ## Python Unittest
 
-1. `webdriver` import
+#### `webdriver` import
 
 ```python
 from selenium import webdrver
 ```
 
-2. 테스트 케이스가 작성될 `class` 정의
+#### 테스트 케이스가 작성될 `class` 정의
 - 테스트를 실행하기 위한 클래스는 unittest 패키지의 TestCase 클래스를 상속받는다.
 
 ```python
@@ -15,7 +15,7 @@ import unittest
 class mainTest(unittest.TestCase):
 ```
 
-3. runTest(self), setUp(self), tearDown(self) 이렇게 세 개의 메소드를 오버라이드한다.
+#### runTest(self), setUp(self), tearDown(self) 이렇게 세 개의 메소드를 오버라이드한다.
 
 ```python
 from selenium import webdrver
@@ -35,7 +35,7 @@ class mainTest(unittest.TestCase):
 ```
 
 
-4. `driver` 라는 이름의 `webdriver` 객체 생성
+#### `driver` 라는 이름의 `webdriver` 객체 생성
 
 ```python
 def setUp(self):
