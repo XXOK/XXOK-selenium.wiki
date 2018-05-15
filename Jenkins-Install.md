@@ -1,4 +1,4 @@
-## 사전 준비
+## 1. 사전 준비
 
 #### Homebrew 설치
 ```python
@@ -19,7 +19,7 @@ $ brew cask install java8
 
 
 
-## 설치
+## 2. 설치
 ```python
 $ brew install jenkins
 ```
@@ -48,7 +48,7 @@ $ cat /Users/[계정명]/.jenkins/secrets/initialAdminPassword
 
 
 
-## 외부 접속 허용
+## 3. 외부 접속 허용
 ```python
 $ cd /usr/local/opt/jenkins
 ```
