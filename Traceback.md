@@ -1,6 +1,7 @@
 ## Traceback
 
 Error의 발생 위치를 추적할 수 있는 Call stack을 출력해준다.
+
 except Exception 동작 시 함수가 실행되도록 구현하였다.
 
 ```python
