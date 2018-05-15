@@ -50,15 +50,15 @@ $ cat /Users/[계정명]/.jenkins/secrets/initialAdminPassword
 
 ## 외부 접속 허용
 ```python
-cd /usr/local/opt/jenkins
+$ cd /usr/local/opt/jenkins
 ```
 ```python
-vi homebrew.mxcl.jenkins.plist
+$ vi homebrew.mxcl.jenkins.plist
 ```
 
 #### httpListenAddress 주소를 0.0.0.0 으로 변경
 ```python
-brew services restart jenkins
+$ brew services restart jenkins
 ```
 
 
