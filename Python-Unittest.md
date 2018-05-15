@@ -42,3 +42,6 @@ def setUp(self):
     self.chromeDriver = PATH('../drivers/mac/chromedriver') # chromedriver 위치 경로
     self.driver = webdriver.Chrome(executable_path=self.chromeDriver)
 ```
+
+## Reference
+http://springs-thursday.iptime.org/?p=130
