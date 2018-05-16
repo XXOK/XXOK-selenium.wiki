@@ -43,6 +43,23 @@ _(Credentials->Add->Jenkins를 선택하면 뜨는 화면)_
 
 #### Username에는 Bitbucket의 Username(계정 id 아님) Password에는 Bitbucket의 패스워드를 입력 후 Add를 누릅니다.
 ---
+<img width="938" alt="2018-05-16 11 24 03" src="https://user-images.githubusercontent.com/32926560/40093141-c27610be-58fb-11e8-8e7d-b60cf07da736.png">
+
+#### Excute Shell 선택 후 아래 코드 입력
+```python
+PATH=$WORKSPACE/venv/bin:/usr/local/bin:$PATH
+
+if which pyenv > /dev/null; then eval “$(pyenv init -)“; fi
+
+export PYTHONIOENCODING=UTF-8
+
+pyenv shell 3.6.5
+
+pip install -r requirements.txt
+
+pytest -v -s monitoring_and
+```
+---
 ![build_trigger](https://user-images.githubusercontent.com/32926560/40041376-b23cf71a-5858-11e8-8300-878fb545e359.png)
 
 #### Build When a change is pushed to Bitbucket 을 체크 합니다.
