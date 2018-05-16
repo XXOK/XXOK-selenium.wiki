@@ -42,7 +42,13 @@ $ brew services start jenkins
 $ cat /Users/[계정명]/.jenkins/secrets/initialAdminPassword
 ```
 
-관리자 생성
+#### 플러그인 설치
+`Install Suggested Plugins` 선택 (플러그인 설치 실패 시 retry)
+
+#### 어드민 계정 생성
+
+#### 내부 로컬 URL 설정 (default: http://0.0.0.0:8080)
+ 
 
 ---
 
