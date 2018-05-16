@@ -45,7 +45,7 @@ _(Credentials->Add->Jenkins를 선택하면 뜨는 화면)_
 ---
 <img width="938" alt="2018-05-16 11 24 03" src="https://user-images.githubusercontent.com/32926560/40093141-c27610be-58fb-11e8-8e7d-b60cf07da736.png">
 
-#### Excute Shell 선택 후 아래 코드 입력
+#### Excute Shell 선택 후 아래 코드 입력 (붙혀넣기 시 쌍따옴표를 다시 적어주자)
 ```python
 PATH=$WORKSPACE/venv/bin:/usr/local/bin:$PATH
 
