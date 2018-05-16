@@ -47,7 +47,8 @@ $ cat /Users/[계정명]/.jenkins/secrets/initialAdminPassword
 
 #### 어드민 계정 생성
 
-#### 내부 로컬 URL 설정 (default: http://0.0.0.0:8080)
+#### 내부 로컬 URL 설정
+default: http://0.0.0.0:8080
  
 
 ---
