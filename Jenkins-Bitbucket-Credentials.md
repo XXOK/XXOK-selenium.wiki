@@ -62,6 +62,8 @@ pytest -v -s
 ---
 brew install pyenv
 
+pyenv install -list
+
 pyenv install 3.6.5
 
 ---
