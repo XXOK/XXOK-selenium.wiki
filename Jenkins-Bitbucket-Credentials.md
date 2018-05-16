@@ -60,6 +60,11 @@ pip install -r requirements.txt
 pytest -v -s monitoring_and
 ```
 ---
+brew install pyenv
+
+pyenv install 3.6.5
+
+---
 ![build_trigger](https://user-images.githubusercontent.com/32926560/40041376-b23cf71a-5858-11e8-8300-878fb545e359.png)
 
 #### Build When a change is pushed to Bitbucket 을 체크 합니다.
