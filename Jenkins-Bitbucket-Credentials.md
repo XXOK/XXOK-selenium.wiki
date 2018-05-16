@@ -57,7 +57,7 @@ pyenv shell 3.6.5
 
 pip install -r requirements.txt
 
-pytest -v -s monitoring_and
+pytest -v -s
 ```
 ---
 brew install pyenv
