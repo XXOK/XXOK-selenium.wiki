@@ -15,3 +15,6 @@ export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
 #### Save
 
 `:wq`
+
+Linux 문서편집기 vi, vim 명령어 정리
+http://hyeonstorage.tistory.com/274
