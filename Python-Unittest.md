@@ -3,7 +3,7 @@
 #### webdriver import
 
 ```python
-from selenium import webdrver
+from selenium import webdriver
 ```
 
 #### 테스트 케이스가 작성될 class 정의
