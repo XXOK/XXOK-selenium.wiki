@@ -18,7 +18,7 @@ class mainTest(unittest.TestCase):
 #### runTest(self), setUp(self), tearDown(self) 이렇게 세 개의 메소드를 오버라이드한다.
 
 ```python
-from selenium import webdrver
+from selenium import webdriver
 import unittest
 
 class mainTest(unittest.TestCase):
